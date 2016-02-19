@@ -3,15 +3,15 @@
 * Open Sourced
 * Remediated theoretical vulnerabilities CVE-2014-0114 and CVE-2015-6420.
 
-## 1.2.0: May 1, 2015: 
+## 1.2.0: May 1, 2015
 
 * Support any arbitrary (configurable) set of custom attributes
 
-## 1.1.0 April 16, 2015: 
+## 1.1.0: April 16, 2015
 
 * Migrated to Code Center 7 SDK.
 
-## 1.0.1 Mar 5, 2015: 
+## 1.0.1: Mar 5, 2015
 
 * Read config file from user's (process owner's) home directory
 
