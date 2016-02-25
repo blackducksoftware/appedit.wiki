@@ -11,6 +11,10 @@
 
 * Migrated to Code Center 7 SDK.
 
+## 1.0.2: Mar 9, 2015
+
+* Fixed bug that caused a null pointer exception setting attr value if the attribute definition was created after the application was created.
+
 ## 1.0.1: Mar 5, 2015
 
 * Read config file from user's (process owner's) home directory
