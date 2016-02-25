@@ -2,7 +2,7 @@
 
 appedit is a web application that makes it possible to enable users (that don't have full write access to the Code Center application details screen) to edit only certain custom application attributes on the application details screen.
 
-## Setup
+## Installation
 
 1. In Code Center: If they do not already exist: Create the custom attributes that end users will edit with AppEdit.
 1. In Code Center: If it does not already exist: Create AppEditURL app custom attribute (type=URL).
