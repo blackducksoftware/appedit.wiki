@@ -13,7 +13,7 @@ appedit is a web application that makes it possible to enable users (that don't 
 1. Run ccimporter to populate AddEdit URL field (or edit some by hand)
 1. Install the AppEdit application:
   1. If AppEdit was previously installed: Remove the AppEdit directory (and all of its contents) and the AppEdit.war file from the CodeCenter/tomcat/webapps directory.
-  1. Copy the new AppEdit .war file (it'll have a name that includes the version) into CodeCenter/tomcat/webapps, **naming it AppEdit.war**
+  1. Copy the new AppEdit .war file that you got from the zip file on the github releases page (it'll have a name that includes the version) into CodeCenter/tomcat/webapps, **naming it AppEdit.war**
   1. Restart tomcat to expand the AppEdit.war file.
 1. Edit the appedit.properties. AppEdit reads the appedit.properties file from the tomcat process owner's (bds_codecenter's) home directory.
   1. If you are installing AppEdit for the first time, create this file by copying it from
