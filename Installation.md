@@ -46,4 +46,4 @@ To launch by hand (for testing):
     ``http://<host>/AppEdit/editappdetails?appName=<Code Center application name>``
 1. Log in as a user that has not been assigned the Code Center auditor role to test the Edit Application Details screen.
 1. Log in as a user that has been assigned the Code Center auditor role to test the Edit NAI Audit Details screen.
-1. For testing with different users, it is useful to be able to logout. To logout, edit the URL in the browser address bar to http[s]://<server>:<port>/appedit/logout. For example: http://localhost:8080/appedit/logout. Hit enter to invoke that URL to log out of the current user's session.
+1. For testing with different users, it is useful to be able to logout the current user, so you can log in as a different user. To logout, change the URL in the browser address bar to http[s]://<server>:<port>/appedit/logout. For example: http://localhost:8080/appedit/logout. Hit enter to invoke that URL to log out of the current user's session.
