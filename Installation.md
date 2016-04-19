@@ -16,7 +16,7 @@ appedit is a web application that makes it possible to enable users (that don't 
   1. If AppEdit was previously installed: Remove the AppEdit directory (and all of its contents) and the AppEdit.war file from the CodeCenter/tomcat/webapps directory.
   1. Copy the new AppEdit .war file that you got from the zip file on the github releases page (it'll have a name that includes the version) into the tomcat/webapps directory, **naming it AppEdit.war** so it matches the URL you configured in the ccimporter config file above.
   1. Restart tomcat to expand the AppEdit.war file.
-1. Edit the appedit.properties. AppEdit reads the appedit.properties file from the tomcat process owner's (bds_codecenter's) home directory.
+1. Edit the appedit.properties. AppEdit reads the appedit.properties file from the tomcat process owner's home directory.
   1. If you are installing AppEdit for the first time, create this file by copying it from
     		CodeCenter/tomcat/webapps/AppEdit/WEB-INF/classes/appedit.properties. If this is not the
     		first installation, check CodeCenter/tomcat/webapps/AppEdit/WEB-INF/classes/appedit.properties
@@ -28,6 +28,7 @@ appedit is a web application that makes it possible to enable users (that don't 
     1. Input field validation for username and password is performed using regular expressions. If you want to adjust those regular expressions to allow/disallow different characters (this can help make the application more secure), adjust the values of the following properties:
         ``field.input.validation.regex.username=\[A-Za-z0-9@_.-\]+
         field.input.validation.regex.psw=.+``
+    1. For the NAI Audit functionality: Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
 
 ## Testing
