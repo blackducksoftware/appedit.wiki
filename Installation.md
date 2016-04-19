@@ -7,7 +7,7 @@ appedit is a web application that makes it possible to enable users (that don't 
 1. In Code Center: 
   1. If they do not already exist: Create the custom attributes that end users will edit with AppEdit.
   1. If it does not already exist: Create AppEditURL app custom attribute (type=URL).
-  1. For the NAI Audit functionality: If it does not already exist: Create the Overall Role that auditors will be assigned.
+  1. For the NAI Audit functionality: If it does not already exist: Create the Overall Role that auditors will be assigned. If this is the only role auditors will be assigned, it must have the following permissions: "Can access the system", "Can read configuration data", "Can have read access to an application".
 1. In the ccimporter config file:
     ``numprefixed.app.attribute.appediturl=<the name of the AppEditURL attribute>
     numprefixed.app.value.appediturl=http://<host:port>/AppEdit/editappdetails
@@ -30,7 +30,10 @@ appedit is a web application that makes it possible to enable users (that don't 
     1. Input field validation for username and password is performed using regular expressions. If you want to adjust those regular expressions to allow/disallow different characters (this can help make the application more secure), adjust the values of the following properties:
         ``field.input.validation.regex.username=\[A-Za-z0-9@_.-\]+
         field.input.validation.regex.psw=.+``
-    1. For the NAI Audit functionality: Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
+    1. For the NAI Audit functionality: 
+      1. Set property db.server=<Code Center database server name>
+      1. Set property auditor.role.name=<Code Center auditor role name>
+      1. Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
 
 ## Testing
