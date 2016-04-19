@@ -31,8 +31,8 @@ appedit is a web application that makes it possible to enable users (that don't 
         ``field.input.validation.regex.username=\[A-Za-z0-9@_.-\]+
         field.input.validation.regex.psw=.+``
     1. For the NAI Audit functionality: 
-      1. Set property db.server=<Code Center database server name>
-      1. Set property auditor.role.name=<Code Center auditor role name>
+      1. Set property ``db.server=<Code Center database server name>``
+      1. Set property ``auditor.role.name=<Code Center auditor role name>``
       1. Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
 
@@ -44,4 +44,6 @@ To launch by hand (for testing):
 1. To avoid having to URL-escape any characters, choose for testing a Code Center application whose name consists only of alphanumeric characters.
 1. Launch the following URL in your browser:
     ``http://<host>/AppEdit/editappdetails?appName=<Code Center application name>``
+1. Log in as a user that has not been assigned the Code Center auditor role to test the Edit Application Details screen.
+1. Log in as a user that has been assigned the Code Center auditor role to test the Edit NAI Audit Details screen.
     
