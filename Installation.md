@@ -4,8 +4,10 @@ appedit is a web application that makes it possible to enable users (that don't 
 
 ## Installation
 
-1. In Code Center: If they do not already exist: Create the custom attributes that end users will edit with AppEdit.
-1. In Code Center: If it does not already exist: Create AppEditURL app custom attribute (type=URL).
+1. In Code Center: 
+  1. If they do not already exist: Create the custom attributes that end users will edit with AppEdit.
+  1. If it does not already exist: Create AppEditURL app custom attribute (type=URL).
+  1. For the NAI Audit functionality: If it does not already exist: Create the Overall Role that auditors will be assigned.
 1. In the ccimporter config file:
     ``numprefixed.app.attribute.appediturl=<the name of the AppEditURL attribute>
     numprefixed.app.value.appediturl=http://<host:port>/AppEdit/editappdetails
