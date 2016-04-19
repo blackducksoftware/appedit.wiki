@@ -34,6 +34,7 @@ appedit is a web application that makes it possible to enable users (that don't 
       1. Set property ``db.server=<Code Center database server name>``
       1. Set property ``auditor.role.name=<Code Center auditor role name>``
       1. Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
+      1. Optionally set nai.audit.date.format to a valid timezone format as described at https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html. For example: ``nai.audit.date.format=MMM-dd-yyyy hh:mm:ss z``
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
 
 ## Testing
