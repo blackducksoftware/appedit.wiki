@@ -14,7 +14,7 @@ If the user that logs into AppEdit is an auditor (they are assigned the designat
 1. In Code Center: 
   1. If they do not already exist: Create the custom attributes that end users will edit with AppEdit.
   1. If it does not already exist: Create AppEditURL app custom attribute (type=URL).
-  1. For the NAI Audit functionality: If it does not already exist: Create the Overall Role that auditors will be assigned. If this is the only role auditors will be assigned, it must have the following permissions: "Can access the system", "Can read configuration data", "Can have read access to an application".
+  1. For the NAI Audit functionality: If it does not already exist: Create the Overall Role that auditors will be assigned. If this is the only role auditors will be assigned, it must have the following permissions: "Can access the system", "Can read configuration data", "Can have read access to an application". Auditor users will also need to be able to view the applications (either through permissions on the auditor role, or on a different role they hold).
 1. If you need to populate the Code Center applications with links to AppEdit:
   1. In the ccimporter config file:
     ``numprefixed.app.attribute.appediturl=<the name of the AppEditURL attribute>
