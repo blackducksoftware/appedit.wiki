@@ -4,7 +4,7 @@ appedit is a web application that makes it possible to enable users (that don't 
 
 ## Installation
 
-1. If you are setting up to use the NAI Audit functionality for the first time: To create the database tables: Using pgAdmin or psql:
+1. If you are setting up to use the NAI Audit functionality for the first time: To create the database tables used to store NAI Audit data: Using pgAdmin or psql:
   1. Connect to the bds_catalog database on the Code Center database server. 
   1. Run VulnNaiAudit_DB_Create.sql, which you'll find at the top level of the AppEdit package (``appedit-<version>.zip``). 
 1. In Code Center: 
