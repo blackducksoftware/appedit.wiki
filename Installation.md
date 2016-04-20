@@ -30,7 +30,8 @@ appedit is a web application that makes it possible to enable users (that don't 
     1. Input field validation for username and password is performed using regular expressions. If you want to adjust those regular expressions to allow/disallow different characters (this can help make the application more secure), adjust the values of the following properties:
         ``field.input.validation.regex.username=\[A-Za-z0-9@_.-\]+
         field.input.validation.regex.psw=.+``
-    1. For the NAI Audit functionality: 
+    1. To disable the NAI Audit functionality, remove or comment out properties ``db.server``, ``auditor.role.name``, and ``nai.audit.status.*``.
+    1. To enable the NAI Audit functionality: 
       1. Set property ``db.server=<Code Center database server name>``
       1. Set property ``auditor.role.name=<Code Center auditor role name>``
       1. Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
