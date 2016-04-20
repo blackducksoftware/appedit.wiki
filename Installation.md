@@ -16,15 +16,10 @@ appedit is a web application that makes it possible to enable users (that don't 
     numprefixed.app.value.appediturl=http://<host:port>/AppEdit/editappdetails
     numprefixed.update.appediturl.on.old.apps=true``
 1. Run ccimporter to populate AddEdit URL field (or edit some by hand)
-1. Install the AppEdit application under \<tomcat installation dir\>/webapps. Log in as the same user that starts tomcat (owns the tomcat process) to perform these steps:
-  1. Change directory to \<tomcat installation dir\>/webapps.
-  1. If AppEdit was previously installed: Remove the AppEdit directory (and all of its contents) and the AppEdit.war file from the CodeCenter/tomcat/webapps directory.
-  1. Copy the new AppEdit .war file that you got from the zip file on the github releases page (it'll have a name that includes the version) into the tomcat/webapps directory, **naming it AppEdit.war** so it matches the URL you configured in the ccimporter config file above.
-  1. Restart tomcat to expand the AppEdit.war file.
 1. Edit the appedit.properties. AppEdit reads the appedit.properties file from the tomcat process owner's home directory.
   1. If you are installing AppEdit for the first time, create this file by copying it from
-    		CodeCenter/tomcat/webapps/AppEdit/WEB-INF/classes/appedit.properties. If this is not the
-    		first installation, check CodeCenter/tomcat/webapps/AppEdit/WEB-INF/classes/appedit.properties
+    		the top level of the AppEdit package (``appedit-<version>.zip``). If this is not the
+    		first installation, check the copy of appedit.properties in the AppEdit package
     		for any new properties. If there are any, merge them into the appedit.properties file
     		in the tomcat process owner's home directory. 
   1. appedit.properties should be configured as follows:
@@ -39,6 +34,11 @@ appedit is a web application that makes it possible to enable users (that don't 
       1. Set property ``auditor.role.name=<Code Center auditor role name>``
       1. Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
       1. Optionally set nai.audit.date.format to a valid timezone format as described at https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html. For example: ``nai.audit.date.format=MMM-dd-yyyy hh:mm:ss z``
+1. Install the AppEdit application under \<tomcat installation dir\>/webapps. Log in as the same user that starts tomcat (owns the tomcat process) to perform these steps:
+  1. Change directory to \<tomcat installation dir\>/webapps.
+  1. If AppEdit was previously installed: Remove the AppEdit directory (and all of its contents) and the AppEdit.war file from the CodeCenter/tomcat/webapps directory.
+  1. Copy the new AppEdit .war file that you got from the zip file on the github releases page (it'll have a name that includes the version) into the tomcat/webapps directory, **naming it AppEdit.war** so it matches the URL you configured in the ccimporter config file above.
+  1. Restart tomcat to expand the AppEdit.war file.
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
 
 ## Testing
