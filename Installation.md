@@ -11,11 +11,12 @@ appedit is a web application that makes it possible to enable users (that don't 
   1. If they do not already exist: Create the custom attributes that end users will edit with AppEdit.
   1. If it does not already exist: Create AppEditURL app custom attribute (type=URL).
   1. For the NAI Audit functionality: If it does not already exist: Create the Overall Role that auditors will be assigned. If this is the only role auditors will be assigned, it must have the following permissions: "Can access the system", "Can read configuration data", "Can have read access to an application".
-1. In the ccimporter config file:
+1. If you need to populate the Code Center applications with links to AppEdit:
+  1. In the ccimporter config file:
     ``numprefixed.app.attribute.appediturl=<the name of the AppEditURL attribute>
     numprefixed.app.value.appediturl=http://<host:port>/AppEdit/editappdetails
     numprefixed.update.appediturl.on.old.apps=true``
-1. Run ccimporter to populate AddEdit URL field (or edit some by hand)
+  1. Run ccimporter to populate AddEdit URL field in Code Center applications.
 1. Edit the appedit.properties. AppEdit reads the appedit.properties file from the tomcat process owner's home directory.
   1. If you are installing AppEdit for the first time, create this file by copying it from
     		the top level of the AppEdit package (``appedit-<version>.zip``). If this is not the
