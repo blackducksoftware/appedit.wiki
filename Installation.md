@@ -10,6 +10,8 @@ If the user that logs into AppEdit is an end user (not an auditor), AppEdit pres
 
 If the user that logs into AppEdit is an auditor (they are assigned the designated auditor role in Code Center), AppEdit presents the Edit NAI Audit Details screen (NAI = "Not An Issue" Remediation Status). This screen enables auditors to add/change NAI audit information (status, and comment) to Application vulnerabilities. The designated auditor role, and the NAI Audit Status choicelist values are configured in the AppEdit configuration file (appedit.properties).
 
+If the auditor rejects the remediation status, the remediation status is automatically changed to a value specified in the configuration.
+
 An audit trail (change history) of changes to the NAI Audit data is written to the table vuln_nai_audit_change_history in the bds_catalog database on the Code Center database server.
 
 ## Installation
@@ -44,6 +46,8 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
       1. Set property ``db.server=<Code Center database server name>``
       1. Set property ``auditor.role.name=<Code Center auditor role name>``
       1. Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
+      1. Set nai.audit.rejected.status.name to the name of the NAI Audit Status choicelist value that means rejected.
+      1. Set nai.audit.rejected.status.changes.rem.status.to to the Remediation Status value to which Remediation Status should be changed when the auditor rejects.
       1. Optionally set nai.audit.date.format to a valid timezone format as described at https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html. For example: ``nai.audit.date.format=MMM-dd-yyyy hh:mm:ss z``
 1. Install the AppEdit application under \<tomcat installation dir\>/webapps. Log in as the same user that starts tomcat (owns the tomcat process) to perform these steps:
   1. Change directory to \<tomcat installation dir\>/webapps.
@@ -51,6 +55,10 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
   1. Copy the new AppEdit .war file that you got from the zip file on the github releases page (it'll have a name that includes the version) into the tomcat/webapps directory, **naming it AppEdit.war** so it matches the URL you configured in the ccimporter config file above.
   1. Restart tomcat to expand the AppEdit.war file.
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
+
+## Notes
+
+The configration file is read only once on startup. Therefore you need to restart tomcat after changing the configuration file.
 
 ## Testing
 
