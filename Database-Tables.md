@@ -1,5 +1,5 @@
-The database tables created for the NAI Audit functionality are described in two HTML files included at the top level of the zip file:
-* vuln_nai_audit_datadictionary.html
-* vuln_nai_audit_change_history_datadictionary.html
+The database tables created for the NAI Audit functionality are created via a script (VulnNaiAudit_DB_Create.sql) that is included at the top level of the zip file. You can refer to this file for details on these tables.
 
-They are created (using the .sql scripts also at the top level of the .zip file) during installation.
+The vuln_nai_audit table stores the NAI Audit metadata. The key that uniquely identifies a records is composed from application ID + Component ID + Vulnerability ID.
+
+The vuln_nai_audit_change_history table is an audit trail of NAI Audit metadata changes. Each time an auditor changes NAI Audit metadata, a record is written to this table.
