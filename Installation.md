@@ -36,7 +36,7 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
     		for any new properties. If there are any, merge them into the appedit.properties file
     		in the tomcat process owner's home directory. 
   1. appedit.properties should be configured as follows:
-    1. Set Code Center server, user, password
+    1. Set Code Center server, user, password. Please refer to the Password Encryption section below.
     1. For each custom attribute to be included in the AppEdit UI: specify the AppEdit UI label (attr.N.label), the Code Center custom attribute name (attr.N.ccname), and the regex to use to validate input (attr.N.regex).
     1. Input field validation for username and password is performed using regular expressions. If you want to adjust those regular expressions to allow/disallow different characters (this can help make the application more secure), adjust the values of the following properties:
         ``field.input.validation.regex.username=\[A-Za-z0-9@_.-\]+
@@ -55,6 +55,15 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
   1. Copy the new AppEdit .war file that you got from the zip file on the github releases page (it'll have a name that includes the version) into the tomcat/webapps directory, **naming it AppEdit.war** so it matches the URL you configured in the ccimporter config file above.
   1. Restart tomcat to expand the AppEdit.war file.
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
+
+## Password Encryption
+Configuration file contain Protex and Code Center passwords, configured via properties of the form:
+```
+<prefix>.password=<value>
+```
+Possible values for ``<prefix>``: protex, cc.
+
+Passwords are entered in plain text, and then (usually) automatically encrypted in-place by the utility the next time it reads the configuration file. When creating a configuration file, set the value of each password to the password in plain text. The first time the utility reads the file, if the property <prefix>.password.isencrypted is not present, it will encrypt the password and insert the property <prefix>.password.isencrypted=true. To change the password, remove the <prefix>.password.isencrypted property, and set <prefix>.password to the password in plain text. To tell the utility to leave the password as plain text, insert <prefix>.password.isencrypted=false.
 
 ## Notes
 
