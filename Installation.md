@@ -57,7 +57,7 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
 
 ## Password Encryption
-The appedit.properties configuration file contain a Code Center passwords, configured via the property:
+The appedit.properties configuration file contain a Code Center password, configured via the property:
 ```
 cc.password=<value>
 ```
