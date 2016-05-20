@@ -57,13 +57,12 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
 1. Launch from Code Center: In Code Center, go to an app, and click on the AppEdit URL View link
 
 ## Password Encryption
-Configuration file contain Protex and Code Center passwords, configured via properties of the form:
+The appedit.properties configuration file contain a Code Center passwords, configured via the property:
 ```
-<prefix>.password=<value>
+cc.password=<value>
 ```
-Possible values for ``<prefix>``: protex, cc.
 
-Passwords are entered in plain text, and then (usually) automatically encrypted in-place by the utility the next time it reads the configuration file. When creating a configuration file, set the value of each password to the password in plain text. The first time the utility reads the file, if the property <prefix>.password.isencrypted is not present, it will encrypt the password and insert the property <prefix>.password.isencrypted=true. To change the password, remove the <prefix>.password.isencrypted property, and set <prefix>.password to the password in plain text. To tell the utility to leave the password as plain text, insert <prefix>.password.isencrypted=false.
+Passwords are entered in plain text, and then (usually) automatically encrypted in-place by the utility the next time it reads the configuration file. When creating a configuration file, set the value of cc.password to the password in plain text. The first time the utility reads the file, if the property cc.password.isencrypted is not present, it will encrypt the password and insert the property cc.password.isencrypted=true. To change the password, remove the cc.password.isencrypted property, and set cc.password to the password in plain text. To tell the utility to leave the password as plain text, insert cc.password.isencrypted=false.
 
 ## Notes
 
