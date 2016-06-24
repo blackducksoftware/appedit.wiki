@@ -48,6 +48,7 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
       1. Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
       1. Set nai.audit.rejected.status.name to the name of the NAI Audit Status choicelist value that means rejected.
       1. Set nai.audit.rejected.status.changes.rem.status.to to the Remediation Status value to which Remediation Status should be changed when the auditor rejects.
+      1. Set nai.audit.rem.status.to.audit to the Code Center Vulnerability Remediation (Review) Status value that means "not an issue".
       1. Optionally set nai.audit.date.format to a valid timezone format as described at https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html. For example: ``nai.audit.date.format=MMM-dd-yyyy hh:mm:ss z``
 1. Install the AppEdit application under \<tomcat installation dir\>/webapps. Log in as the same user that starts tomcat (owns the tomcat process) to perform these steps:
   1. Change directory to \<tomcat installation dir\>/webapps.
