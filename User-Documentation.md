@@ -6,6 +6,10 @@ To approve one or more NAI decisions, select those records (using the checkboxes
 
 To reject one or more NAI decisions, select those records (using the checkboxes in column 1), change NAI Audit Status to Rejected, enter a comment, and click Save. Because only those vulnerabilities marked NAI appear on this screen, the records you reject will disappear from this view after you click Save.
 
+When you change a vulnerabilty's NAI Audit Status to Rejected, the following changes will be made to the remediation data for that vulnerability:
+1. The remediation status will be changed to Unreviewed.
+1. The target and actual remediation dates will be cleared.
+
 # End Users
 
 If you are an end user, once you log in, the Edit Application Details screen will display, enabling you to edit one or more attributes on the selected application. Enter or edit the attribute value(s), and click Submit to save.
