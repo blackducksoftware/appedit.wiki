@@ -1,0 +1,11 @@
+# Auditors
+
+If you are an auditor, once you log in, the Edit NAI Audit Details screen will display, showing all of the vulnerabilities for the selected application with remediation status (also called review status) set to "not an issue" (NAI) (the actual remediation status value that means NAI depends on how your system is configured).
+
+To approve one or more NAI decisions, select those records (using the checkboxes in column 1), change NAI Audit Status to Approved, enter a comment, and click Save.
+
+To reject one or more NAI decisions, select those records (using the checkboxes in column 1), change NAI Audit Status to Rejected, enter a comment, and click Save. Because only those vulnerabilities marked NAI appear on this screen, the records you reject will disappear from this view after you click Save.
+
+# End Users
+
+If you are an end user, once you log in, the Edit Application Details screen will display, enabling you to edit one or more attributes on the selected application. Enter or edit the attribute value(s), and click Submit to save.
