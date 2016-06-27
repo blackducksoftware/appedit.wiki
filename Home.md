@@ -6,4 +6,6 @@ appedit is a web application that makes it possible to enable users (that don't 
 
 [Release Notes](https://github.com/blackducksoftware/appedit/wiki/Release-Notes)
 
+[User Documentation](https://github.com/blackducksoftware/appedit/wiki/User-Documentation)
+
 [Developer Documentation](https://github.com/blackducksoftware/appedit/wiki/Developer-Documentation)
