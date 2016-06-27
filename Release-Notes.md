@@ -1,6 +1,6 @@
 ## 1.4.0: June 27, 2016
 
-* Added functionality for auditing vulnerabilities with remediation status (review status) set to "not an issue".
+* Added Edit NAI Audit: functionality for auditing vulnerabilities with remediation status (review status) set to "not an issue".
 
 ## 1.3.0: Feb 12, 2016
 
