@@ -1,6 +1,8 @@
 # Auditors
 
-If you are an auditor, once you log in, the Edit NAI Audit Details screen will display, showing all of the vulnerabilities for the selected application with remediation status (also called review status) set to "not an issue" (NAI) (the actual remediation status value that means NAI depends on how your system is configured).
+If you are an auditor, once you log in, the Edit NAI Audit Details screen will display, showing all of the vulnerabilities for the selected application that:
+* Have a remediation status (also called review status) set to "not an issue" (NAI) (the actual remediation status value that means NAI depends on how your system is configured), OR
+* Have been audited before (have an NAI Audit Status other than "unreviewed").
 
 To approve one or more NAI decisions, select those records (using the checkboxes in column 1), change NAI Audit Status to Approved, enter a comment, and click Save.
 
