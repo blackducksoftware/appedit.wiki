@@ -1,3 +1,7 @@
+## 1.4.1: June 28, 2016
+
+* Audited vulnerabilities are now included in the list of vulnerabilities on the Edit NAI Audit screen (in addition to vulnerabilities marked "not an issue").
+
 ## 1.4.0: June 27, 2016
 
 * Added Edit NAI Audit: functionality for auditing vulnerabilities with remediation status (review status) set to "not an issue".
