@@ -80,3 +80,16 @@ To launch by hand (for testing):
 1. Log in as a user that has not been assigned the Code Center auditor role to test the Edit Application Details screen.
 1. Log in as a user that has been assigned the Code Center auditor role to test the Edit NAI Audit Details screen.
 1. For testing with different users, it is useful to be able to logout the current user, so you can log in as a different user. To logout, change the URL in the browser address bar to ``http[s]://<server>[:<port>]/appedit/logout``. For example: ``http://localhost:8080/appedit/logout``. Hit enter to invoke that URL to log out of the current user's session. After you log back in, use the same URL you used in step 3 to open the edit screen.
+
+### Code Center Database Schema Dependencies
+
+For better performance against large Code Center databases, there are two components within AppEdit that read directly from the Code Center database (via SQL). If the Code Center database schema changes, these may stop working. The operations performed via SQL are:
+
+1. Upon login, check to see whether the user is an auditor (has the auditor role assigned in Code Center).
+1. Upon loading the NAI Audit Details page, read vulnerabilities for each component.
+
+In each case, AppEdit can be configured to use the SDK-based component instead of the SQL-based component. This may be necessary if the Code Center schema has changed, and one of the operations mentioned above is failing as a result.
+
+To configure AppEdit to check whether the user is an auditor via the SDK (not SQL), in AppEditApplicationContext.xml (which is packaged within the .war file in WEB-INF/classes/spring), change ``<bean id="userAuthenticationDao" class="com.blackducksoftware.tools.appedit.core.dao.hybrid.HybridUserAuthenticationDao" />`` to ``<bean id="userAuthenticationDao" class="com.blackducksoftware.tools.appedit.core.dao.cc.CcUserAuthenticationDao" />``.
+
+To configure AppEdit to read vulnerabilities via the SDK (not SQL), in AppEditApplicationContext.xml (which is packaged within the .war file in WEB-INF/classes/spring), change ``<bean id="appCompVulnDetailsDao" class="com.blackducksoftware.tools.appedit.naiaudit.dao.hybrid.HybridAppCompVulnDetailsDao" />`` to ``<bean id="appCompVulnDetailsDao" class="com.blackducksoftware.tools.appedit.naiaudit.dao.cc.CcAppCompVulnDetailsDao" />``.
