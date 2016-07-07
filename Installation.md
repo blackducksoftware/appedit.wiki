@@ -83,6 +83,8 @@ To launch by hand (for testing):
 
 ### Code Center Database Schema Dependencies
 
+[As of AppEdit 1.4.2]
+
 For better performance against large Code Center databases, there are two components within AppEdit that read directly from the Code Center database (via SQL). If the Code Center database schema changes, these may stop working. The operations performed via SQL are:
 
 1. Upon login, check to see whether the user is an auditor (has the auditor role assigned in Code Center).
