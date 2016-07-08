@@ -67,7 +67,8 @@ Passwords are entered in plain text, and then (usually) automatically encrypted 
 
 ## Notes
 
-The configration file is read only once on startup. Therefore you need to restart tomcat after changing the configuration file.
+* The configration file is read only once on startup. Therefore you need to restart tomcat after changing the configuration file.
+* NAI Audit: The list of vulnerability remediation status names are cached for 1 hour. If a remediation status choicelist value is renamed in Code Center (Administration > Attributes > Vulnerability Status), the change may not appear in AppEdit for up to 1 hour. You can restart the application server (e.g. tomcat) to force the Code Center change to appear in AppEdit sooner.
 
 ## Testing
 
