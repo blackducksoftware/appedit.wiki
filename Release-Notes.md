@@ -1,3 +1,8 @@
+## 1.4.2: July 8, 2016
+
+* Improved performance on login.
+* NAI Audit: Improved performance on page load and save.
+
 ## 1.4.1: June 28, 2016
 
 * Audited vulnerabilities are now included in the list of vulnerabilities on the Edit NAI Audit screen (in addition to vulnerabilities marked "not an issue").
