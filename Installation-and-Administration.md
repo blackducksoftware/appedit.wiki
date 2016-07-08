@@ -50,6 +50,7 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
       1. Set nai.audit.rejected.status.changes.rem.status.to to the Remediation Status value to which Remediation Status should be changed when the auditor rejects.
       1. Set nai.audit.rem.status.to.audit to the Code Center Vulnerability Remediation (Review) Status value that means "not an issue".
       1. Optionally set nai.audit.date.format to a valid timezone format as described at https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html. For example: ``nai.audit.date.format=MMM-dd-yyyy hh:mm:ss z``
+      1. If you are running against a Code Center server older than version 7.1.1, add the following property: ``nai.audit.cc.is.pre.7.1.1=true``
 1. Install the AppEdit application under \<tomcat installation dir\>/webapps. Log in as the same user that starts tomcat (owns the tomcat process) to perform these steps:
   1. Change directory to \<tomcat installation dir\>/webapps.
   1. If AppEdit was previously installed: Remove the AppEdit directory (and all of its contents) and the AppEdit.war file from the CodeCenter/tomcat/webapps directory.
