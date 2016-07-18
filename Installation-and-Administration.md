@@ -29,7 +29,7 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
     numprefixed.app.value.appediturl=http://<host:port>/AppEdit/editappdetails
     numprefixed.update.appediturl.on.old.apps=true``
   1. Run ccimporter to populate AddEdit URL field in Code Center applications.
-1. Edit the appedit.properties. AppEdit reads the appedit.properties file from the tomcat process owner's home directory.
+1. Edit the appedit.properties. On application server (e.g. tomcat) startup, AppEdit reads the appedit.properties file from the tomcat process owner's home directory.
   1. If you are installing AppEdit for the first time, create this file by copying it from
     		the top level of the AppEdit package (``appedit-<version>.zip``). If this is not the
     		first installation, check the copy of appedit.properties in the AppEdit package
