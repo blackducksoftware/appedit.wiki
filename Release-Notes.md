@@ -1,3 +1,12 @@
+## 1.4.3: TBD, 2016
+
+* Additional improvements to performance on page load.
+* Edit NAI Audit Details page:
+  * Sort and scroll position are now preserved upon Save.
+  * Exit button logs out and exits the browser window (if it was automatically launched).
+* Updated Application Details page:
+  * Exit button logs out and exits the browser window (if it was automatically launched).
+
 ## 1.4.2: July 8, 2016
 
 * Improved performance on login.
