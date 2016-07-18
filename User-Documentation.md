@@ -13,6 +13,10 @@ When you change a vulnerabilty's NAI Audit Status to Rejected, the following cha
 1. The remediation status will be changed to Unreviewed.
 1. The target and actual remediation dates will be cleared.
 
+Clicking the Exit button will log you out of AppEdit and exit the browser window (if it was automatically launched).
+
 # End Users
 
-If you are an end user, once you log in, the Edit Application Details screen will display, enabling you to edit one or more attributes on the selected application. Enter or edit the attribute value(s), and click Submit to save.
+If you are an end user, once you log in, the Edit Application Details screen will display, enabling you to edit one or more attributes on the selected application. Enter or edit the attribute value(s), and click Submit to save. The new (changed) values will be displayed on the Updated Application Details screen.
+
+Clicking the Exit button on the pdated Application Details screen will log you out of AppEdit and exit the browser window (if it was automatically launched).
