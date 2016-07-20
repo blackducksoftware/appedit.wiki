@@ -19,8 +19,8 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
 ### NAI Audit Database Table Creation
 
 If you are setting up to use the NAI Audit functionality for the first time: To create the database tables used to store NAI Audit data: Using pgAdmin or psql:
-  1. Connect to the bds_catalog database on the Code Center database server. 
-  1. Run VulnNaiAudit_DB_Create.sql, which you'll find at the top level of the AppEdit package (``appedit-<version>.zip``). 
+1. Connect to the bds_catalog database on the Code Center database server. 
+1. Run VulnNaiAudit_DB_Create.sql, which you'll find at the top level of the AppEdit package (``appedit-<version>.zip``). 
 
 ### Code Center Configuration
 
