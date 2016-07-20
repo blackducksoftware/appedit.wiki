@@ -100,7 +100,17 @@ The first step in troubleshooting generally involves examining one or both of th
   1. The server-side log, AppEdit.log, which is located in the application server (tomcat) logs directory.
   1. The client-side (browser) log, which is displayed using the browser console. For example, in Firefox: From the menu, select Developer > Web Console, then select editappdetails or editnaiauditdetails (depending on which page you are troubleshooting). 
 
-Additional clues into the causes of client-side issues can be discovered using other browser troubleshooting capabilities, such as the debugger, network traffic trace, etc.
+Additional information about server-side activity can be discovered by setting the logging level to DEBUG. To change the logging level (assuming the application server is tomcat):
+1. Stop tomcat
+1. Edit the file <tomcat>/webapps/AppEdit/WEB-INF/classes/log4j.properties and adjust the 3 lines under "# Categories". Recommending settings for debugging:
+    log4j.category.com.blackducksoftware.tools.appedit=DEBUG
+    log4j.category.com.blackducksoftware.tools.connector=DEBUG
+    log4j.category.com.blackducksoftware.tools.connector.codecenter.common=INFO
+1. Start tomcat
+
+To return the logging level to INFO, repeat the process, but this time comment out the three lines under "# Categories".
+
+Additional information about client-side activity can be discovered using other browser troubleshooting capabilities, such as the debugger, network traffic trace, etc.
 
 ### Code Center Database Schema Dependencies
 
