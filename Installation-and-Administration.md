@@ -16,20 +16,31 @@ An audit trail (change history) of changes to the NAI Audit data is written to t
 
 ## Installation
 
-1. If you are setting up to use the NAI Audit functionality for the first time: To create the database tables used to store NAI Audit data: Using pgAdmin or psql:
+### NAI Audit Database Table Creation
+
+If you are setting up to use the NAI Audit functionality for the first time: To create the database tables used to store NAI Audit data: Using pgAdmin or psql:
   1. Connect to the bds_catalog database on the Code Center database server. 
   1. Run VulnNaiAudit_DB_Create.sql, which you'll find at the top level of the AppEdit package (``appedit-<version>.zip``). 
-1. In Code Center: 
+
+### Code Center Configuration
+
+In Code Center: 
   1. If they do not already exist: Create the custom attributes that end users will edit with AppEdit.
   1. If it does not already exist: Create AppEditURL app custom attribute (type=URL).
   1. For the NAI Audit functionality: If it does not already exist: Create the Overall Role that auditors will be assigned. If this is the only role auditors will be assigned, it must have the following permissions: "Can access the system", "Can read configuration data", "Can have read access to an application". Auditor users will also need to be able to view the applications (either through permissions on the auditor role, or on a different role they hold).
-1. If you need to populate the Code Center applications with links to AppEdit:
+
+### Populating Code Center Application Links to AppEdit
+
+If you need to populate the Code Center applications with links to AppEdit:
   1. In the ccimporter config file:
     ``numprefixed.app.attribute.appediturl=<the name of the AppEditURL attribute>
     numprefixed.app.value.appediturl=http://<host:port>/AppEdit/editappdetails
     numprefixed.update.appediturl.on.old.apps=true``
   1. Run ccimporter to populate AddEdit URL field in Code Center applications.
-1. Edit the appedit.properties. On application server (e.g. tomcat) startup, AppEdit reads the appedit.properties file from the tomcat process owner's home directory.
+
+### AppEdit Configuration
+
+Edit the appedit.properties. On application server (e.g. tomcat) startup, AppEdit reads the appedit.properties file from the tomcat process owner's home directory.
   1. If you are installing AppEdit for the first time, create this file by copying it from
     		the top level of the AppEdit package (``appedit-<version>.zip``). If this is not the
     		first installation, check the copy of appedit.properties in the AppEdit package
