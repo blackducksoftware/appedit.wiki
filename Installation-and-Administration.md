@@ -108,9 +108,11 @@ Additional clues into the causes of client-side issues can be discovered using o
 
 For better performance against large Code Center databases, there are three components within AppEdit that read directly from the Code Center database (via SQL). If the Code Center database schema changes, these may stop working. The operations performed via SQL are:
 
-1. Upon login, check to see whether the user is an auditor (has the auditor role assigned in Code Center).
-1. Upon loading the NAI Audit Details page, lookup the name/version of each component ID.
-1. Upon loading the NAI Audit Details page, read vulnerabilities for each component.
+1. Upon login, check to see whether the user is an auditor (has the auditor role assigned in Code Center). This is performed by the JdbcUserRoleDao object.
+1. Prior to, or upon loading the NAI Audit Details page, lookup the name/version of each component ID.
+  1. The name/version of each possibly-NAI component may (if configured) be pre-loaded into a cache. This pre-loading, by the ComponentCachePopulator object, occurs once soon after startup, and then periodically (typically nightly) there-after.
+  1. If pre-loading is disabled, or has not occurred yet, on-demand loading is performed by the JdbcComponentNameVersionDao object.
+1. Upon loading the NAI Audit Details page, read vulnerabilities for each component. This is performed by the JdbcVulnerabilityDao object.
 
 In each case, AppEdit can be configured to use the SDK-based component instead of the SQL-based component. This may be necessary if the Code Center schema has changed, and one of the operations mentioned above is failing as a result.
 
