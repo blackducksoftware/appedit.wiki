@@ -94,6 +94,14 @@ To launch by hand (for testing):
 1. Log in as a user that has not been assigned the Code Center auditor role to test the Edit Application Details screen.
 1. Log in as a user that has been assigned the Code Center auditor role to test the Edit NAI Audit Details screen.
 
+## Troubleshooting
+
+The first step in troubleshooting generally involves examining one or both of the following logs:
+  1. The server-side log, AppEdit.log, which is located in the application server (tomcat) logs directory.
+  1. The client-side (browser) log, which is displayed using the browser console. For example, in Firefox: From the menu, select Developer > Web Console, then select editappdetails or editnaiauditdetails (depending on which page you are troubleshooting). 
+
+Additional clues into the causes of client-side issues can be discovered using other browser troubleshooting capabilities, such as the debugger, network traffic trace, etc.
+
 ### Code Center Database Schema Dependencies
 
 [As of AppEdit 1.4.2]
