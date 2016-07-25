@@ -19,4 +19,4 @@ Clicking the Exit button will log you out of AppEdit and exit the browser window
 
 If you are an end user, once you log in, the Edit Application Details screen will display, enabling you to edit one or more attributes on the selected application. Enter or edit the attribute value(s), and click Submit to save. The new (changed) values will be displayed on the Updated Application Details screen.
 
-Clicking the Exit button on the pdated Application Details screen will log you out of AppEdit and exit the browser window (if it was automatically launched).
+Clicking the Cancel button on the Edit Application Details screen, or the Exit button on the Updated Application Details screen, AppEdit will log you out of AppEdit and exit the browser window (if it was automatically launched).
