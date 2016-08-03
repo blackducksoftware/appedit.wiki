@@ -124,7 +124,7 @@ For better performance against large Code Center databases, there are three comp
   1. If pre-loading is disabled, or has not occurred yet, on-demand loading is performed by the JdbcComponentNameVersionDao object.
 1. Upon loading the NAI Audit Details page, read vulnerabilities for each component. This is performed by the JdbcVulnerabilityDao object.
 
-In each case, AppEdit can be configured to use the SDK-based component instead of the SQL-based component. This may be necessary if the Code Center schema has changed, and one of the operations mentioned above is failing as a result.
+In each case, AppEdit can be built to use the SDK-based component instead of the SQL-based component. This may be necessary if the Code Center schema has changed, and one of the operations mentioned above is failing as a result.
 
 To configure AppEdit to check whether the user is an auditor via the SDK (not SQL), in AppEditApplicationContext.xml (which is packaged within the .war file in WEB-INF/classes/spring), change:
 
@@ -143,3 +143,5 @@ to:
 ``<bean id="appCompVulnDetailsDao" class="com.blackducksoftware.tools.appedit.naiaudit.dao.cc.CcAppCompVulnDetailsDao" />``.
 
 If you replace HybridAppCompVulnDetailsDao with CcAppCompVulnDetailsDao in AppEditApplicationContext.xml, you can also remove the bean declarations for componentNameVersionDao, componentCachePopulator, componentCachePopulatorJob, runSoonTrigger, cronTrigger, taskExecutor, and org.springframework.scheduling.quartz.SchedulerFactoryBean.
+
+After changing AppEditApplicationContext.xml, you will need to rebuild AppEdit.
