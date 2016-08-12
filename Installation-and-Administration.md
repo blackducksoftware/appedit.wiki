@@ -57,7 +57,7 @@ Edit the appedit.properties. On application server (e.g. tomcat) startup, AppEdi
       1. Set property ``db.server=<Code Center database server name>``
       1. Set property ``db.port=<Code Center database port>``
       1. Set property ``db.user=<Code Center database user name>``
-      1. Set property ``db.password=<Code Center database password>``
+      1. Set property ``db.password=<Code Center database password>``.  Please refer to the Password Encryption section below.
       1. Set property ``auditor.role.name=<Code Center auditor role name>``
       1. Define the NAI Audit Status choicelist values by defining properties nai.audit.status.0, nai.audit.status.1, etc. The final character of each property name is an integer index (start numbering at 0). The value of each property is a value in the NAI Audit Status choicelist presented to the auditor.
       1. Set nai.audit.rejected.status.name to the name of the NAI Audit Status choicelist value that means rejected.
