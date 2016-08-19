@@ -40,6 +40,8 @@ If you need to populate the Code Center applications with links to AppEdit:
 
 ### AppEdit Configuration
 
+For details on the syntax used in appedit.properties, please see [Configuration Files](https://github.com/blackducksoftware/common-framework/wiki/Configuration-Files).
+
 Edit the appedit.properties. On application server (e.g. tomcat) startup, AppEdit reads the appedit.properties file from the tomcat process owner's home directory.
   1. If you are installing AppEdit for the first time, create this file by copying it from
     		the top level of the AppEdit package (``appedit-<version>.zip``). If this is not the
