@@ -1,3 +1,7 @@
+## 1.4.4: Aug 24, 2016
+
+* Replace EProperties with Apache Commons Configuration
+
 ## 1.4.3: July 25, 2016
 
 * Additional improvements to performance on page load.
